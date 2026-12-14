@@ -1,0 +1,185 @@
+test_add_list_update_delete_and_duplicate_check (test_dp.TestFinanceTrackerDB.test_add_list_update_delete_and_duplicate_check) ... ERROR
+test_backup_and_restore_round_trip_and_errors (test_dp.TestFinanceTrackerDB.test_backup_and_restore_round_trip_and_errors) ... ERROR
+test_budgets_and_cli (test_dp.TestFinanceTrackerDB.test_budgets_and_cli) ... ERROR
+test_category_spending_trend_edge_cases (test_dp.TestFinanceTrackerDB.test_category_spending_trend_edge_cases) ... ERROR
+test_cli_contributions_flag_and_filters (test_dp.TestFinanceTrackerDB.test_cli_contributions_flag_and_filters) ... ERROR
+test_cli_exclude_savings_flag_across_views (test_dp.TestFinanceTrackerDB.test_cli_exclude_savings_flag_across_views) ... ERROR
+test_csv_import_and_export (test_dp.TestFinanceTrackerDB.test_csv_import_and_export) ... ERROR
+test_interactive_menu_option_20_savings_contributions (test_dp.TestFinanceTrackerDB.test_interactive_menu_option_20_savings_contributions) ... ERROR
+test_interactive_update_delete_budget_and_bulk_handlers (test_dp.TestFinanceTrackerDB.test_interactive_update_delete_budget_and_bulk_handlers) ... ERROR
+test_invalid_date_ranges_and_iso_weeks (test_dp.TestFinanceTrackerDB.test_invalid_date_ranges_and_iso_weeks) ... ERROR
+test_monthly_and_period_report_edge_cases (test_dp.TestFinanceTrackerDB.test_monthly_and_period_report_edge_cases) ... ERROR
+test_net_worth_summary_and_cli (test_dp.TestFinanceTrackerDB.test_net_worth_summary_and_cli) ... ERROR
+test_recurring_bills_and_reminders (test_dp.TestFinanceTrackerDB.test_recurring_bills_and_reminders) ... ERROR
+test_savings_goals_and_cli (test_dp.TestFinanceTrackerDB.test_savings_goals_and_cli) ... ERROR
+test_weekly_spending_breakdown_and_cli (test_dp.TestFinanceTrackerDB.test_weekly_spending_breakdown_and_cli) ... ERROR
+
+======================================================================
+ERROR: test_add_list_update_delete_and_duplicate_check (test_dp.TestFinanceTrackerDB.test_add_list_update_delete_and_duplicate_check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_backup_and_restore_round_trip_and_errors (test_dp.TestFinanceTrackerDB.test_backup_and_restore_round_trip_and_errors)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_budgets_and_cli (test_dp.TestFinanceTrackerDB.test_budgets_and_cli)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_category_spending_trend_edge_cases (test_dp.TestFinanceTrackerDB.test_category_spending_trend_edge_cases)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_cli_contributions_flag_and_filters (test_dp.TestFinanceTrackerDB.test_cli_contributions_flag_and_filters)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_cli_exclude_savings_flag_across_views (test_dp.TestFinanceTrackerDB.test_cli_exclude_savings_flag_across_views)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_csv_import_and_export (test_dp.TestFinanceTrackerDB.test_csv_import_and_export)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_interactive_menu_option_20_savings_contributions (test_dp.TestFinanceTrackerDB.test_interactive_menu_option_20_savings_contributions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_interactive_update_delete_budget_and_bulk_handlers (test_dp.TestFinanceTrackerDB.test_interactive_update_delete_budget_and_bulk_handlers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_invalid_date_ranges_and_iso_weeks (test_dp.TestFinanceTrackerDB.test_invalid_date_ranges_and_iso_weeks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_monthly_and_period_report_edge_cases (test_dp.TestFinanceTrackerDB.test_monthly_and_period_report_edge_cases)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_net_worth_summary_and_cli (test_dp.TestFinanceTrackerDB.test_net_worth_summary_and_cli)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_recurring_bills_and_reminders (test_dp.TestFinanceTrackerDB.test_recurring_bills_and_reminders)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_savings_goals_and_cli (test_dp.TestFinanceTrackerDB.test_savings_goals_and_cli)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+======================================================================
+ERROR: test_weekly_spending_breakdown_and_cli (test_dp.TestFinanceTrackerDB.test_weekly_spending_breakdown_and_cli)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 27, in setUp
+    self._orig_db_path = cast(Path, _db_attr("DB_PATH"))
+                                    ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\HP\Downloads\Financial_tracker\test_dp.py", line 17, in _db_attr
+    return getattr(db, name)
+AttributeError: module 'db' has no attribute 'DB_PATH'
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.013s
+
+FAILED (errors=15)
